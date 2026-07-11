@@ -316,6 +316,26 @@ img, svg, video, canvas, iframe, table, pre { max-width: 100%; }
         </div>
     </section>
 
+    <!-- ============ SLIDE: AULA EM VÍDEO (INTRO) ============ -->
+    <section class="min-h-screen flex flex-col items-center justify-center px-6 py-16">
+        <div class="text-center mb-10" data-aos="fade-up">
+            <div class="slide-title-row justify-center flex items-center gap-4">
+                <div class="icon-hero"><i data-lucide="play-circle" class="primary-color w-6 h-6"></i></div>
+                <h2 class="text-4xl md:text-5xl font-black">Comece pela aula em vídeo</h2>
+            </div>
+            <p class="text-soft text-lg mt-3">Assista antes de mergulhar no manual</p>
+        </div>
+        <div class="glass-card w-full max-w-4xl p-4 md:p-5" data-aos="fade-up">
+            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
+                <iframe src="https://www.youtube.com/embed/tM55fYj9Nb8?si=9XpDXTnaDnMPcTTk"
+                    title="YouTube video player" frameborder="0"
+                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+            </div>
+        </div>
+    </section>
+
     <!-- ============ SLIDE 2: O PRINCÍPIO QUE NÃO MUDA ============ -->
     <section class="min-h-screen flex flex-col items-center justify-center px-6 py-16 relative overflow-hidden">
         <div class="text-center mb-8" data-aos="fade-up">
@@ -596,26 +616,6 @@ img, svg, video, canvas, iframe, table, pre { max-width: 100%; }
         </div>
     </section>
 
-    <!-- ============ SLIDE: AULA EM VÍDEO ============ -->
-    <section class="min-h-screen flex flex-col items-center justify-center px-6 py-16">
-        <div class="text-center mb-10" data-aos="fade-up">
-            <div class="slide-title-row justify-center flex items-center gap-4">
-                <div class="icon-hero"><i data-lucide="play-circle" class="primary-color w-6 h-6"></i></div>
-                <h2 class="text-4xl md:text-5xl font-black">Aula em vídeo</h2>
-            </div>
-            <p class="text-soft text-lg mt-3">Assista antes de aplicar o manual no dia a dia</p>
-        </div>
-        <div class="glass-card w-full max-w-4xl p-4 md:p-5" data-aos="fade-up">
-            <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border-radius:10px;">
-                <iframe src="https://www.youtube.com/embed/tM55fYj9Nb8?si=9XpDXTnaDnMPcTTk"
-                    title="YouTube video player" frameborder="0"
-                    style="position:absolute;top:0;left:0;width:100%;height:100%;border:0;"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-            </div>
-        </div>
-    </section>
-
     <!-- ============ SLIDE 16: ENCERRAMENTO ============ -->
     <section class="min-h-screen flex flex-col items-center justify-center relative overflow-hidden px-6">
         <div class="cta-breathe absolute inset-0 pointer-events-none"></div>
@@ -650,11 +650,15 @@ img, svg, video, canvas, iframe, table, pre { max-width: 100%; }
             </div>
             <p class="text-soft text-lg mt-3">Leva 30 segundos — o quanto você recomendaria este treinamento?</p>
         </div>
-        <div class="glass-card w-full max-w-3xl p-3 md:p-4" data-aos="fade-up" style="background:#ffffff;">
+        <div class="glass-card w-full max-w-3xl p-3 md:p-4" style="background:#ffffff;">
             <iframe src="https://api.leadconnectorhq.com/widget/survey/KdMmmlurjlSfzqPEFFuI"
-                style="border:none;width:100%;min-height:600px;border-radius:10px;display:block;"
+                style="border:none;width:100%;min-height:640px;border-radius:10px;display:block;"
                 scrolling="no" id="KdMmmlurjlSfzqPEFFuI" title="survey"></iframe>
         </div>
+        <p class="text-softer text-sm mt-4 text-center">Não carregou o formulário?
+            <a href="https://api.leadconnectorhq.com/widget/survey/KdMmmlurjlSfzqPEFFuI" target="_blank" rel="noopener" class="primary-color underline">Abrir em nova aba</a>
+            <span class="block text-xs mt-1 opacity-70">(o formulário só carrega com internet, num site publicado — não abre por arquivo local)</span>
+        </p>
     </section>
 
     <!-- Script de auto-resize do formulário GoHighLevel / LeadConnector -->
